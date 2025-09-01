@@ -1,0 +1,138 @@
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>المنشد شادي عودة | الحجز الرسمي</title>
+  <meta name="description" content="الموقع الرسمي لحجز المنشد شادي عودة للمناسبات والحفلات. صوت روحاني مميز مع إيقاعات شرقية وعالمية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "dayjs": "https://esm.sh/dayjs@1.11.11"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="spotlight"></div>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div id="vignette" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="name glow">المنشد شادي عودة</div>
+        <div class="tagline">صوت روحاني مميز مع إيقاعات شرقية وعالمية</div>
+      </div>
+      <nav class="quick-actions">
+        <a href="#booking" class="btn btn-gold">احجز الآن</a>
+        <a href="tel:01070424858" class="btn btn-outline">اتصل الآن</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container reveal">
+      <div class="hero-text">
+        <h1 class="glow">المنشد شادي عودة</h1>
+        <p class="lead">صوت روحاني مميز مع إيقاعات شرقية وعالمية</p>
+        <div class="hero-cta">
+          <a href="#booking" class="btn btn-gold btn-lg">احجز الآن</a>
+          <a href="tel:01070424858" class="btn btn-outline btn-lg">اتصل الآن</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="./Picsart_25-09-01_18-07-02-121.jpg" alt="صورة المنشد شادي عودة" class="portrait glow-img" />
+        <div class="sheen" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <h2 class="section-title">تعريف</h2>
+      <p class="section-text">
+        منشد يتميز بصوت عذب وأداء روحي يناسب جميع المناسبات. يقدم إنشاد ديني، ابتهالات، وفقرات فنية مميزة.
+      </p>
+      <div class="chips">
+        <span class="chip">إنشاد ديني</span>
+        <span class="chip">ابتهالات</span>
+        <span class="chip">فقرات فنية</span>
+      </div>
+      <div class="instruments">
+        <h3 class="sub-title">الآلات الإيقاعية</h3>
+        <ul class="list">
+          <li>دف</li>
+          <li>كاتم</li>
+          <li>بينجوز</li>
+          <li>رق</li>
+          <li>درامز</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="booking" class="section container reveal">
+      <h2 class="section-title">احجز الآن</h2>
+      <form id="bookingForm" class="form">
+        <div class="field">
+          <label for="fullName">الاسم الكامل</label>
+          <input id="fullName" name="fullName" type="text" required placeholder="اكتب اسمك الكامل" inputmode="text" />
+        </div>
+        <div class="field">
+          <label for="phone">رقم الهاتف</label>
+          <input id="phone" name="phone" type="tel" required placeholder="ابدأ برمز الدولة إن وجد" inputmode="tel" />
+        </div>
+        <div class="field">
+          <label for="eventType">نوع المناسبة</label>
+          <select id="eventType" name="eventType" required>
+            <option value="" disabled selected>اختر نوع المناسبة</option>
+            <option>زفاف</option>
+            <option>خطوبة</option>
+            <option>حفلة خاصة</option>
+            <option>مؤتمر</option>
+            <option>مناسبة دينية</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="location">مكان الحفل</label>
+          <input id="location" name="location" type="text" required placeholder="المدينة / القاعة / العنوان" />
+        </div>
+        <div class="field">
+          <label for="datetime">التاريخ والوقت المطلوب</label>
+          <input id="datetime" name="datetime" type="datetime-local" required />
+        </div>
+        <button type="submit" class="btn btn-gold btn-submit">إرسال عبر WhatsApp</button>
+        <p class="helper">يتم إرسال تفاصيل الحجز إلى واتساب مباشرة.</p>
+      </form>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <h2 class="section-title">التواصل</h2>
+      <div class="contact-cards">
+        <a class="contact-card" href="https://wa.me/201551833733" target="_blank" rel="noopener">
+          <span class="emoji">📱</span>
+          <div>
+            <div class="label">للحجز عبر WhatsApp</div>
+            <div class="value">01551833733</div>
+          </div>
+        </a>
+        <a class="contact-card" href="tel:01070424858">
+          <span class="emoji">📞</span>
+          <div>
+            <div class="label">للتواصل عبر الاتصال المباشر</div>
+            <div class="value">01070424858</div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© جميع الحقوق محفوظة - المنشد شادي عودة</p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
